@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+pypdf
+python-docx
+langchain-text-splitters
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+langchain-community
+openai
+python-dotenv

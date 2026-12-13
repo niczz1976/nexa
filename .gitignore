@@ -1,0 +1,17 @@
+# Environment secrets (contains OpenRouter API key)
+backend/.env
+.env
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Uploaded files, FAISS vector index, and Hugging Face cache
+data/uploaded_files/
+data/faiss_index/
+*.faiss
+*.pkl
